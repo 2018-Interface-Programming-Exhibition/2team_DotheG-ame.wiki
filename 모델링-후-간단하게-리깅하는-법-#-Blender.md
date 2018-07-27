@@ -2,7 +2,7 @@
 > 블렌더로 모델링 후 리깅하는 법
 > mash와 armature 합치기
 
-### 악
+### 방법
 1. 하단 Add 버튼 > Armature > single bone 
 2. edit mode에서 척추(중심)를 먼저 잡아 준 뒤
     * z로 bone 위치 파악 또는
@@ -15,3 +15,6 @@
 
 #### **메쉬와 연동되게 bone을 생성해야 오류가 안남**
 > 자세한 확인은 2team_DotheG-ame > Study > 2kyung19 > moleRigging.blend 확인
+
+### 참고
+* https://www.youtube.com/watch?v=cp1YRaTZBfw
