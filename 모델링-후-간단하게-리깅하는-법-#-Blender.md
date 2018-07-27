@@ -8,7 +8,7 @@
     * z로 bone 위치 파악 또는
     * 우측 Armature > Display > X-Ray 체크
 3. ctrl + 좌클릭 으로 계속 bone을 이음
-4. 떨어져 있는 bone(ex. 상반신과 하반신)은 shift+우클릭으로 이을 bont 체크 후 > ctrl+p > Keep Offset 클릭
+4. 떨어져 있는 bone(ex. 상반신과 하반신)은 shift+우클릭으로 이을 bone 체크 후 > ctrl+p > Keep Offset 클릭
 5. 완성 후 pose mode에서 armature를 모두 선택하고 (단축키 a) object mode로 돌아가 단축키 b를 이용해 메쉬 전체 선택
 6. ctrl + p  > with automatic weights 클릭
 7. pose mode에서 각 본을 좌클릭 한 후 검토
